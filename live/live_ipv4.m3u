@@ -1,5 +1,5 @@
 #EXTM3U x-tvg-url="https://epg.v1.mk/fy.xml","http://epg.51zmt.top:8000/e.xml","https://epg.pw/xmltv/epg_CN.xml","https://epg.pw/xmltv/epg_HK.xml","https://epg.pw/xmltv/epg_TW.xml"
-#EXTINF:-1 group-title="更新日期",2026-12-19
+#EXTINF:-1 group-title="更新日期",2026-12-21
 https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
 #EXTINF:-1 group-title="🍎┃广东频道",广州综合
 https://tencentplay.gztv.com/live/zonghes.m3u8$IPV4•线路1
@@ -68,15 +68,13 @@ https://zby.130519.xyz/PLTV/11/224/3221226122/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV3
 http://gmxw.7766.org:808/hls/91/index.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV3
-http://222.169.85.8:9901/tsfile/live/0003_1.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV3
-http://iptv.huuc.edu.cn/hls/cctv3hd.m3u8$IPV4•线路3
+http://175.8.28.207:9999/tsfile/live/0003_1.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV3
-http://175.8.28.207:9999/tsfile/live/0003_1.m3u8$IPV4•线路4
+http://112.27.235.94:8000/hls/3/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV3
-http://112.27.235.94:8000/hls/3/index.m3u8$IPV4•线路5
-#EXTINF:-1 group-title="🥝┃央视频道",CCTV3
-https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8$IPV4•线路6
+https://zby.130519.xyz/PLTV/11/224/3221225766/index.m3u8$IPV4•线路5
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV4
 http://iptv.huuc.edu.cn/hls/cctv4hd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV4
@@ -98,9 +96,7 @@ https://zby.130519.xyz/PLTV/11/224/3221225734/index.m3u8$IPV4•线路5
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV5+
 http://223.78.65.165:9901/tsfile/live/0006_1.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV5+
-http://120.76.248.139/live/bfgd/4200000246.m3u8$IPV4•线路2
-#EXTINF:-1 group-title="🥝┃央视频道",CCTV5+
-http://112.27.235.94:8000/hls/6/index.m3u8$IPV4•线路3
+http://112.27.235.94:8000/hls/6/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV6
 http://iptv.huuc.edu.cn/hls/cctv6hd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV6
@@ -118,13 +114,15 @@ http://112.27.235.94:8000/hls/8/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV7
 https://zby.130519.xyz/PLTV/11/224/3221225701/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV8
-http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$IPV4•线路1
+http://gmxw.7766.org:808/hls/96/index.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV8
-http://175.8.28.207:9999/tsfile/live/0008_1.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/cctv8hd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV8
-http://112.27.235.94:8000/hls/9/index.m3u8$IPV4•线路3
+http://175.8.28.207:9999/tsfile/live/0008_1.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV8
-https://zby.130519.xyz/PLTV/11/224/3221225736/index.m3u8$IPV4•线路4
+http://112.27.235.94:8000/hls/9/index.m3u8$IPV4•线路4
+#EXTINF:-1 group-title="🥝┃央视频道",CCTV8
+https://zby.130519.xyz/PLTV/11/224/3221225736/index.m3u8$IPV4•线路5
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV9
 http://iptv.huuc.edu.cn/hls/cctv9hd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV9
@@ -160,15 +158,13 @@ https://zby.130519.xyz/PLTV/11/224/3221226103/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV13
 http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV13
-http://120.76.248.139/live/bfgd/4200000067.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV13
-http://iptv.huuc.edu.cn/hls/cctv13hd.m3u8$IPV4•线路3
+http://175.8.28.207:9999/tsfile/live/0013_1.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV13
-http://175.8.28.207:9999/tsfile/live/0013_1.m3u8$IPV4•线路4
+http://112.27.235.94:8000/hls/14/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV13
-http://112.27.235.94:8000/hls/14/index.m3u8$IPV4•线路5
-#EXTINF:-1 group-title="🥝┃央视频道",CCTV13
-https://zby.130519.xyz/PLTV/11/224/3221226128/index.m3u8$IPV4•线路6
+https://zby.130519.xyz/PLTV/11/224/3221226128/index.m3u8$IPV4•线路5
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV14
 http://iptv.huuc.edu.cn/hls/cctv14hd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV14
@@ -178,25 +174,23 @@ http://112.27.235.94:8000/hls/15/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV14
 https://zby.130519.xyz/PLTV/11/224/3221225738/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV15
-http://120.76.248.139/live/bfgd/4200000133.m3u8$IPV4•线路1
+http://112.27.235.94:8000/hls/16/index.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV15
-http://112.27.235.94:8000/hls/16/index.m3u8$IPV4•线路2
-#EXTINF:-1 group-title="🥝┃央视频道",CCTV15
-https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8$IPV4•线路3
+https://zby.130519.xyz/PLTV/11/224/3221226147/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV16
-https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8$IPV4
+http://gmxw.7766.org:808/hls/169/index.m3u8$IPV4•线路1
+#EXTINF:-1 group-title="🥝┃央视频道",CCTV16
+https://zby.130519.xyz/PLTV/11/224/3221226120/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV17
 https://live.264788.xyz/channel/cctv17$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV17
 http://74.48.192.96:82/live.php$IPV4•线路2
-#EXTINF:-1 group-title="🥝┃央视频道",CCTV17
-http://120.76.248.139/live/bfgd/4200000204.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV4K
 http://vip1.xinketongxun.fun:8082/tsfile/live/1026_1.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥝┃央视频道",CCTV4K
 http://www.tszhgjj.cn:7000/rtp/239.253.93.134:6631$IPV4•线路2
 #EXTINF:-1 group-title="🥝┃央视频道",CETV1
-http://120.76.248.139/live/bfgd/4200000135.m3u8$IPV4
+https://zby.130519.xyz/PLTV/11/224/3221225775/index.m3u8$IPV4
 #EXTINF:-1 group-title="🥝┃央视频道",CETV2
 https://zby.130519.xyz/PLTV/11/224/3221226153/index.m3u8$IPV4
 #EXTINF:-1 group-title="🥭┃卫视频道",浙江卫视
@@ -244,27 +238,25 @@ http://112.27.235.94:8000/hls/32/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",江苏卫视
 https://zby.130519.xyz/PLTV/11/224/3221225720/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",山东卫视
-http://120.76.248.139/live/bfgd/4200000099.m3u8$IPV4•线路1
+http://iptv.huuc.edu.cn/hls/sdhd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",山东卫视
-http://iptv.huuc.edu.cn/hls/sdhd.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/34/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",山东卫视
-http://112.27.235.94:8000/hls/34/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",山东卫视
-https://zby.130519.xyz/PLTV/11/224/3221225733/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225733/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",北京卫视
-http://120.76.248.139/live/bfgd/4200000083.m3u8$IPV4•线路1
+http://iptv.huuc.edu.cn/hls/btv1hd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",北京卫视
-http://iptv.huuc.edu.cn/hls/btv1hd.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/27/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",北京卫视
-http://112.27.235.94:8000/hls/27/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",北京卫视
-https://zby.130519.xyz/PLTV/11/224/3221225724/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225724/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",安徽卫视
-http://iptv.huuc.edu.cn/hls/ahhd.m3u8$IPV4•线路1
+http://gmxw.7766.org:808/hls/40/index.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",安徽卫视
-http://112.27.235.94:8000/hls/26/index.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/ahhd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",安徽卫视
-https://zby.130519.xyz/PLTV/11/224/3221225739/index.m3u8$IPV4•线路3
+http://112.27.235.94:8000/hls/26/index.m3u8$IPV4•线路3
+#EXTINF:-1 group-title="🥭┃卫视频道",安徽卫视
+https://zby.130519.xyz/PLTV/11/224/3221225739/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥭┃卫视频道",重庆卫视
 http://iptv.huuc.edu.cn/hls/cqhd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",重庆卫视
@@ -282,47 +274,35 @@ https://zby.130519.xyz/PLTV/11/224/3221226152/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
 http://live.zohi.tv/video/s10001-fztv-3/index.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
-http://120.76.248.139/live/bfgd/4200000483.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/dnhd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
-http://iptv.huuc.edu.cn/hls/dnhd.m3u8$IPV4•线路3
+http://112.27.235.94:8000/hls/38/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
-http://112.27.235.94:8000/hls/38/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225745/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
-https://zby.130519.xyz/PLTV/11/224/3221225745/index.m3u8$IPV4•线路5
-#EXTINF:-1 group-title="🥭┃卫视频道",东南卫视
-http://8.138.7.223/tv/fjtv1.php$IPV4•线路6
+http://8.138.7.223/tv/fjtv1.php$IPV4•线路5
 #EXTINF:-1 group-title="🥭┃卫视频道",深圳卫视
-http://120.76.248.139/live/bfgd/4200000100.m3u8$IPV4•线路1
+http://iptv.huuc.edu.cn/hls/szhd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",深圳卫视
-http://iptv.huuc.edu.cn/hls/szhd.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/33/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",深圳卫视
-http://112.27.235.94:8000/hls/33/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",深圳卫视
-https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225728/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
-http://120.76.248.139/live/bfgd/4200000092.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/gdhd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
-http://222.169.85.8:9901/tsfile/live/0125_1.m3u8$IPV4•线路3
+http://112.27.235.94:8000/hls/30/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
-http://iptv.huuc.edu.cn/hls/gdhd.m3u8$IPV4•线路4
-#EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
-http://112.27.235.94:8000/hls/30/index.m3u8$IPV4•线路5
-#EXTINF:-1 group-title="🥭┃卫视频道",广东卫视
-https://zby.130519.xyz/PLTV/11/224/3221225731/index.m3u8$IPV4•线路6
+https://zby.130519.xyz/PLTV/11/224/3221225731/index.m3u8$IPV4•线路4
 #EXTINF:-1 group-title="🥭┃卫视频道",广西卫视
-http://120.76.248.139/live/bfgd/4200000116.m3u8$IPV4•线路1
-#EXTINF:-1 group-title="🥭┃卫视频道",广西卫视
-https://zby.130519.xyz/PLTV/11/224/3221226084/index.m3u8$IPV4•线路2
+https://zby.130519.xyz/PLTV/11/224/3221226084/index.m3u8$IPV4
 #EXTINF:-1 group-title="🥭┃卫视频道",厦门卫视
 http://e2.woc.iiiya.cn:28888/rtp/239.61.2.11:8060$IPV4
 #EXTINF:-1 group-title="🥭┃卫视频道",甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",甘肃卫视
-http://120.76.248.139/live/bfgd/4200000119.m3u8$IPV4•线路2
-#EXTINF:-1 group-title="🥭┃卫视频道",甘肃卫视
-https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8$IPV4•线路3
+https://zby.130519.xyz/PLTV/11/224/3221226090/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",贵州卫视
 https://live.264788.xyz/channel/guizhouweishi$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",贵州卫视
@@ -350,19 +330,15 @@ http://1.94.31.214/php/hntv.php$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",黑龙江卫视
-http://120.76.248.139/live/bfgd/4200000095.m3u8$IPV4•线路2
+http://iptv.huuc.edu.cn/hls/hljhd.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",黑龙江卫视
-http://iptv.huuc.edu.cn/hls/hljhd.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",黑龙江卫视
-http://112.27.235.94:8000/hls/48/index.m3u8$IPV4•线路4
+http://112.27.235.94:8000/hls/48/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",湖北卫视
-http://120.76.248.139/live/bfgd/4200000102.m3u8$IPV4•线路1
+http://iptv.huuc.edu.cn/hls/hbhd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",湖北卫视
-http://iptv.huuc.edu.cn/hls/hbhd.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/41/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",湖北卫视
-http://112.27.235.94:8000/hls/41/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",湖北卫视
-https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225729/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",江西卫视
 https://live.264788.xyz/channel/jiangxiweishi$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",江西卫视
@@ -396,17 +372,13 @@ https://live.264788.xyz/channel/ningxiaweishi$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",宁夏卫视
 http://120.76.248.139/live/bfgd/4200000118.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",青海卫视
-http://120.76.248.139/live/bfgd/4200000111.m3u8$IPV4•线路1
-#EXTINF:-1 group-title="🥭┃卫视频道",青海卫视
-https://zby.130519.xyz/PLTV/11/224/3221226105/index.m3u8$IPV4•线路2
+https://zby.130519.xyz/PLTV/11/224/3221226105/index.m3u8$IPV4
 #EXTINF:-1 group-title="🥭┃卫视频道",天津卫视
-http://222.169.85.8:9901/tsfile/live/0135_1.m3u8$IPV4•线路1
+http://iptv.huuc.edu.cn/hls/tjhd.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",天津卫视
-http://iptv.huuc.edu.cn/hls/tjhd.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/42/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",天津卫视
-http://112.27.235.94:8000/hls/42/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",天津卫视
-https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221225742/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",海南卫视
 http://120.76.248.139/live/bfgd/4200000473.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",海南卫视
@@ -418,17 +390,13 @@ https://live.264788.xyz/channel/xinjiangweishi$IPV4
 #EXTINF:-1 group-title="🥭┃卫视频道",云南卫视
 http://nn.7x9d.cn/xzc2.php$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",云南卫视
-http://120.76.248.139/live/bfgd/4200000482.m3u8$IPV4•线路2
+http://112.27.235.94:8000/hls/40/index.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",云南卫视
-http://112.27.235.94:8000/hls/40/index.m3u8$IPV4•线路3
-#EXTINF:-1 group-title="🥭┃卫视频道",云南卫视
-https://zby.130519.xyz/PLTV/11/224/3221226109/index.m3u8$IPV4•线路4
+https://zby.130519.xyz/PLTV/11/224/3221226109/index.m3u8$IPV4•线路3
 #EXTINF:-1 group-title="🥭┃卫视频道",西藏卫视
 https://live.264788.xyz/channel/xizangweishi$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",西藏卫视
-http://120.76.248.139/live/bfgd/4200000121.m3u8$IPV4•线路2
-#EXTINF:-1 group-title="🥭┃卫视频道",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8$IPV4•线路3
+http://112.27.5.218:9901/tsfile/live/0111_1.m3u8$IPV4•线路2
 #EXTINF:-1 group-title="🥭┃卫视频道",海峡卫视
 http://8.138.7.223/tv/hxws.m3u8$IPV4•线路1
 #EXTINF:-1 group-title="🥭┃卫视频道",海峡卫视
